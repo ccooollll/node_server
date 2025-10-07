@@ -1,0 +1,24 @@
+{
+    "ERROR": {
+        "_UNCLEAN": "Some of the parameters are incorrect.",
+        "_MISSING_PARAM": "Please complete all of the requested information.",
+        "_INVALID_REQUEST": "The request is invalid.",
+        "_INTERNAL": "Looks like we have a temporary service issue.",
+        "_NOT_FOUND": "Resource not found.",
+        "_ACCESS_DENIED": "Access denied.",
+        "_PERMISSION_DENIED": "Permission denied.",
+        "_MISSING_AUTH_TOKEN": "Missing session header.",
+        "_MISSING_FILTER":  "Missing filter in the project.",
+        "_PUBLISHED_PROJECT": "The project has already been published.",
+        "_DRAFT_PROJECT": "The project is currently in draft status.",
+        "_INVALID_PROJECT": "The project is invalid or does not exist.",
+        "_PERMISSION_UPDATE_OWN_ROLE": "Permission denied. You are not allowed to update your own role.",
+        "_FILE_NOT_READY": "File generation is in progress.",
+        "_FILE_ERROR": "Error encountered during file generation.",
+        "_FILE_EXPIRED": "File is expired. Please regenerate the file.",
+        "_MISS_BUNDLE": "The `x-bundle-uuid` is missing in the request header. Please provide a valid bundle UUID to proceed.",
+        "_FILE_COMPLETE": "File already generated successfully. Regeneration is not required.",
+        "_CONFLICT": "Resource conflict encountered.",
+        "_INVALID_PROGRAM": "The program is invalid or does not exist."
+    }
+}

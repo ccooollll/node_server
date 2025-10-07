@@ -1,0 +1,21 @@
+{
+  "log": {
+    "level": "debug"
+  },
+  "server": {
+    "secure": false,
+    "port": 3001,
+    "host": "0.0.0.0"
+  },
+  "locale": "en",
+  "route": "/api",
+  "app_url": "https://careflow.poqi.ca",
+  "database": {
+    "username": "root",
+    "password": "Abc12345",
+    "database": "data_broker",
+    "host": "localhost",
+    "port": 3306,
+    "dialect": "mysql"
+  }
+}

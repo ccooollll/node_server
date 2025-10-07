@@ -1,0 +1,33 @@
+{
+  "name": "careflow-node-server",
+  "version": "1.0.0",
+  "description": "",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "imports": {
+    "#config/server": "./config/server.json",
+    "#core/*": "./core/*.js",
+    "#locale": "./locale/locale.js",
+    "#logger": "./logger.js",
+    "#models": "./models/models.js",
+    "#routes/api": "./routes/api.js",
+    "#server/*": "./server/*.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@bitbucket.org/antsdm/careflow-controller-server.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "homepage": "https://bitbucket.org/antsdm/careflow-controller-server#readme",
+  "dependencies": {
+    "compression": "^1.8.1",
+    "express": "^5.1.0",
+    "log4js": "^6.6.1",
+    "moment": "^2.29.4",
+    "mysql2": "^3.15.1",
+    "sequelize": "^6.37.7"
+  }
+}
