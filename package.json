@@ -16,13 +16,8 @@
     "#routes/api/*": "./routes/api/*.js",
     "#server/*": "./server/*.js"
   },
-  "repository": {
-    "type": "git",
-    "url": "git+ssh://git@bitbucket.org/antsdm/careflow-controller-server.git"
-  },
   "author": "",
   "license": "ISC",
-  "homepage": "https://bitbucket.org/antsdm/careflow-controller-server#readme",
   "dependencies": {
     "compression": "^1.8.1",
     "express": "^5.1.0",
